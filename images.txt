@@ -1,2 +1,1 @@
-kunkundi/crossdesk-server
 mxxm/llama-cpp-gfx906:rocm-633
